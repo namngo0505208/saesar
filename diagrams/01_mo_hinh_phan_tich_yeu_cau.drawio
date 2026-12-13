@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="page1" name="Mô hình phân tích yêu cầu">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="MÔ HÌNH PHÂN TÍCH YÊU CẦU — ĐỀ TÀI 5: MÃ HÓA CAESAR ĐƠN GIẢN (MỤC 2.4)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#1F4E78;" vertex="1" parent="1">
+          <mxGeometry x="50" y="20" width="1000" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="HỆ THỐNG MÃ HÓA CAESAR ĐƠN GIẢN&#10;(Ứng dụng Console Python — Nhóm 1)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#1F4E78;strokeColor=#1F4E78;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="350" y="80" width="400" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="YÊU CẦU CHỨC NĂNG" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2F5597;strokeColor=#2F5597;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="130" y="190" width="280" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="YÊU CẦU PHI CHỨC NĂNG" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#548235;strokeColor=#548235;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="690" y="190" width="280" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="1. Menu điều hướng 2 chức năng:&#10;(1) Mã hóa, (2) Giải mã, (0) Thoát" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="275" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="307" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="2. Nhập &amp; Kiểm tra dữ liệu đầu vào:&#10;Chuỗi a-z thường (không dấu/khoảng trắng), khóa k nguyên" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="355" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" value="3. Chức năng Mã hóa Caesar:&#10;Dịch xuôi k vị trí xoay vòng 26 ký tự (hỗ trợ k=0, k&gt;26, k&lt;0)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="435" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="467" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" value="4. Chức năng Giải mã Caesar:&#10;Dịch ngược k vị trí xoay vòng 26 ký tự, khôi phục bản rõ" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="515" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="547" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" value="5. Xuất kết quả &amp; Lặp lại phiên:&#10;In kết quả rõ ràng, quay lại Menu cho đến khi chọn 0" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="595" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="627" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="1. Tính dễ sử dụng (Usability):&#10;Giao diện Console trực quan, hướng dẫn nhập liệu rõ ràng" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="590" y="275" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="307" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" value="2. Độ tin cậy &amp; Xử lý ngoại lệ (Reliability):&#10;Không treo/crash khi người dùng nhập sai chuỗi hoặc khóa k" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="590" y="370" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="402" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="3. Hiệu năng (Performance):&#10;Độ phức tạp thời gian &amp; bộ nhớ O(n) theo độ dài chuỗi" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="590" y="465" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="497" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" value="4. Tính bảo trì &amp; Hợp tác (Maintainability):&#10;Tách rõ 3 module (TV1–TV2–TV3), tách file kiem_thu_tu_dong.py &amp; lưu trên GitHub" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=8;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="590" y="560" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

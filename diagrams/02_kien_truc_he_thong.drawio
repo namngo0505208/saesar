@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="page1" name="Kiến trúc hệ thống (chuẩn logic)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="790" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="SƠ ĐỒ KIẾN TRÚC LIỀN MẠCH 3 MODULE, BẢN ĐÓNG GÓI &amp; KIỂM THỬ (MỤC 3.1 &amp; SLIDE 11)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#1F4E78;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1100" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Người dùng&#10;(Console Input / Output)" style="ellipse;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="450" y="65" width="240" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="tv3_giai_ma.py [TV3 — Điều phối &amp; Giải mã]&#10;- chay_chuong_trinh(): Ghép TV1 + TV2 + TV3 chạy Menu Console (1, 2, 0)&#10;- giai_ma_caesar(van_ban_ma, khoa): Dịch ngược k vị trí xoay vòng 26" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#1F4E78;strokeColor=#1F4E78;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="280" y="165" width="580" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Chạy &amp; tương tác Console" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="tv1_menu_va_nhap_lieu.py [TV1]&#10;- hien_thi_menu(), chon_chuc_nang()&#10;- kiem_tra_chuoi(van_ban): kiểm tra a..z&#10;- nhap_van_ban(), kiem_tra_khoa(), nhap_khoa()" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontFamily=Arial;fontSize=11;fontStyle=0;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="325" width="420" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="tv2_ma_hoa.py [TV2]&#10;- SO_KY_TU = 26, MA_CHU_A = ord('a')&#10;- ma_hoa_caesar(van_ban, khoa) -&gt; str&#10;- Dùng list + .append() + ''.join() đạt O(n)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF2CC;strokeColor=#D6B656;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#000000;align=left;verticalAlign=middle;strokeWidth=1.5;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="325" width="420" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="import Menu &amp; Kiểm tra đầu vào" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="import ma_hoa_caesar()" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="chuong_trinh_caesar_hoan_chinh.py [Bản đóng gói 1 tệp hoàn chỉnh — Demo &amp; Quay Video]&#10;Tổng hợp liền mạch toàn bộ code: Menu/Nhập liệu (TV1) + Mã hóa (TV2) + Giải mã (TV3) — Bấm Run ▶ chạy ngay" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E2EFDA;strokeColor=#82B366;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="180" y="515" width="780" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Đóng gói TV1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="Đóng gói TV3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="Đóng gói TV2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="kiem_thu_tu_dong.py [TV3 — Kiểm thử tự động tách riêng (1-Click Run ▶)]&#10;Kiểm tra tự động 16 Test Case (TC01–TC16): Chuẩn, Xoay vòng, Biên khóa k, Ngoại lệ đầu vào &amp; Khả nghịch 606 tổ hợp" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E1D5E7;strokeColor=#9673A6;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="180" y="665" width="780" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="import &amp; kiểm thử cả 3 phần (TV1 + TV2 + TV3)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Arial;fontSize=11;fontStyle=1;strokeWidth=1.5;strokeColor=#333333;endArrow=classic;endFill=1;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="14" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
